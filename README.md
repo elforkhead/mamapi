@@ -46,7 +46,7 @@ Or run behind a gluetun container that was not started in the same compose as ma
 Not recommended for general use.
 
 ```yaml
-DEBUG: True
+DEBUG=True
 ```
 
 ---
@@ -54,7 +54,7 @@ DEBUG: True
 **Write the mam_id in use to a "current_mamid" file in the data directory.**
 
 ```yaml
-WRITE_CURRENT_MAMID: True
+WRITE_CURRENT_MAMID=True
 ```
 
 ---
@@ -64,7 +64,7 @@ WRITE_CURRENT_MAMID: True
 Use in conjunction with a docker restart policy of 'unless-stopped' to force a container restart if network connection is lost. Useful if you lose connection when your VPN container restarts.
 
 ```yaml
-SHUTDOWN_ON_DISCONNECT: True
+SHUTDOWN_ON_DISCONNECT=True
 ```
 
 ---
@@ -74,10 +74,10 @@ SHUTDOWN_ON_DISCONNECT: True
 [Provide a comma separated list of apprise service URLs](https://github.com/caronc/apprise). Sends a notification if your current ASN has not been authorized with MAM.
 
 ```yaml
-NOTIFY_URLS: >
+NOTIFY_URLS=>
   firsturlhere,
   secondurlhere,
   thirdurlhere
 # OR ONE LINE FORMAT, USEFUL IF YOUR ARE NOT WRITING DIRECTLY IN YAML
-NOTIFY_URLS: "firsturlhere, secondurlhere, thirdurlhere"
+NOTIFY_URLS="firsturlhere, secondurlhere, thirdurlhere"
 ```
